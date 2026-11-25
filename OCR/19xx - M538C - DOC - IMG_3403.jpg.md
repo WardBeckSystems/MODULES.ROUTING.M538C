@@ -1,5 +1,5 @@
 # 19xx - M538C - DOC - IMG_3403.jpg
-Wiki page: [Documents](../../../PAGES/Documents.md)
+Wiki page: [Documents](../../../../PAGES/Documents.md)
 
 
 - **Year:** unknown (unknown)
@@ -35,7 +35,7 @@ AuX
 
 ```json
 {
- "file": "Modules/ROUTING/M538C/19xx - M538C - DOC - IMG_3403.jpg",
+ "file": "Modules/ROUTING/M538C/MANUALS/19xx - M538C - DOC - IMG_3403.jpg",
  "sha256": "6ad97acda62996403fc243bcd912f5a3dd421af79f19d31fca3c38d65efac56c",
  "kind": "doc",
  "models": [

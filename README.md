@@ -1,6 +1,6 @@
 # M538C Stereo Switcher Module · Routing
 
-Ward-Beck Systems M538C, 1985|18. Wiki page: [M538C on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M538C.html)
+Ward-Beck Systems M538C, 1985|18. Wiki page: [M538C on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.ROUTING.M538C/)
 
 | Folder | What is in it | Files |
 |---|---|---|
